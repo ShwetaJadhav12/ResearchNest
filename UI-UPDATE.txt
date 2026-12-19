@@ -1,0 +1,45 @@
+ResearchNest UI, appearance, and notifications update
+
+QUICK INSTALL
+Extract ResearchNest-UI-only.zip and copy its client folder into your existing
+ResearchNest folder, replacing matching files. It contains frontend files only.
+Run npm run dev in client; run npm run build for production deployments.
+The home route remains the dashboard. The landing page is at /landing.
+
+PREVIEWS
+Development server: http://127.0.0.1:5174
+Appearance settings: /settings
+Notifications: /notifications
+This preview is local to this computer, not a publicly hosted site.
+
+APPEARANCE
+Six accent palettes; four font families; four text sizes. Changes apply across
+the site immediately and persist in this browser. Reset restores the default.
+No account or backend connection is required for appearance settings.
+
+NOTIFICATIONS
+Full inbox with all/unread filtering, unread badge, refresh, mark-all-read,
+loading/error states, real-time socket updates, and polling fallback.
+Existing GET /api/notifications and PATCH notification endpoints are reused.
+Your original server already provides this functionality; no extra backend
+service is required. Run your original backend and sign in to receive real
+workspace invitations, paper, discussion, and progress notifications.
+Clear read hides read items on this device; it does not delete server records.
+The existing API returns the latest 40 notifications and a total unread count.
+No email delivery or browser push subscription has been added.
+
+FULL PROJECT
+ResearchNest-Updated.zip contains project source and the rebuilt client/dist.
+node_modules and Git history are omitted. Run npm ci in client and server when
+using the full source copy, then follow your original startup instructions.
+Original environment files are retained in the full archive.
+
+VERIFICATION
+Production frontend build passed. Appearance combinations, corrupt/unavailable
+storage, and persistence were checked. Responsive layouts were checked at phone,
+tablet, and desktop widths. Notification filtering, marking read, badge updates,
+and device clearing were checked with isolated sample data; those fixtures are
+not included. Live authenticated socket/API delivery requires your backend and
+was not exercised. A bundle-size warning remains in the production build.
+All 42 original server files, API client, authentication context, and dependency
+manifests/lockfile match your supplied ZIP byte for byte.
